@@ -111,7 +111,7 @@ El sistema permite:
 # 📂 Estructura del proyecto
 
 ```bash
-tecnillantas/
+PlataformaGestionTallerMecanico/
 │
 ├── assets/                 # Recursos y estilos
 ├── components/             # Componentes reutilizables
@@ -143,7 +143,7 @@ tecnillantas/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/usuario/tecnillantas.git
+git clone https://github.com/isairey/PlataformaGestionTallerMecanico.git
 ```
 
 ---
@@ -151,7 +151,7 @@ git clone https://github.com/usuario/tecnillantas.git
 ## 2️⃣ Entrar al proyecto
 
 ```bash
-cd tecnillantas
+cd PlataformaGestionTallerMecanico
 ```
 
 ---
@@ -295,7 +295,7 @@ git push origin feature/nueva-funcionalidad
 
 <div align="center">
 
-## Tecnillantas — Automotive Web Platform
+## Isai Reyes — Automotive Web Platform
 
 Proyecto desarrollado para modernizar la experiencia digital en tiendas automotrices y venta de llantas 🚀
 
